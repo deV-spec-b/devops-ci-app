@@ -9,14 +9,14 @@ def create_app():
     @application.get("/health")
     def health():
         """Возвращает результат простой проверки жизнеспособности."""
-        return jsonify(status="ok")
+        return jsonify(status="unhealthy")
 
     @application.get("/")
     def index():
         """Возвращает сведения о службе."""
         return jsonify(
             service="devops-ci-app",
-            version="1.0.0",
+            version="1.1.0-skorobagatko",
             status="running",
         )
 
